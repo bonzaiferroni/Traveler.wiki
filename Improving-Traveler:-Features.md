@@ -53,3 +53,9 @@ Here is an example of how you might use it:
     if (data.path) { creep.say(`${data.path.length} more!`); }
 
 ![return data example](http://i.imgur.com/V1vUukz.gif)
+
+## `options.ensurePath`
+
+Since `findRoute` has some overhead, it isn't used in cases where the room-distance is 2 or less. The vast majority of PathFinder calls do not fail in these circumstances, and findRoute might even force it to take a less than ideal path. However, there are some locations in the screeps world that are unusually tricky to path to, and this heuristic breaks down. In cases where the initial path attempt fails without findRoute, it will now repath using findRoute using this option. 
+
+Another alternative is to just use `options.useFindRoute = true`. Hopefully future versions of Traveler will have a more elegant solution to this problem and a similar class of problems, most likely by using a different algorithm for including/excluding rooms.
