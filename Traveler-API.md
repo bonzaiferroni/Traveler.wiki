@@ -9,6 +9,8 @@ argument | type | description
 `goal` | Object | Object with a property `pos: RoomPosition`.
 `options` | Object | Optional object with one or more of properties described below
 
+### Options
+
 property | type | description
 --- | --- | ---
 `ignoreRoads` | boolean | Creeps won't prefer roads above plains (will still prefer them to swamps). Default is `false`.
