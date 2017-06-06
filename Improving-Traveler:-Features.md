@@ -20,7 +20,7 @@ If your creep can't move due to fatigue, it will now be surrounded by a blue hal
 
 ![stuck](http://i.imgur.com/CY7mpsJ.gif)
 
-If your creep discovered it didn't move last tick, it will start showing a purple halo of confusion and doubt. This gets brighter as your stuck value increases until the creep finally decides to repath.
+If your creep discovered it didn't move last tick, it will start showing a purple halo of confusion and doubt. This gets brighter as your stuck value increases until the creep finally decides to repath or it becomes so bright that your monitor catches on fire, whichever comes first.
 
 ## New Options
 
