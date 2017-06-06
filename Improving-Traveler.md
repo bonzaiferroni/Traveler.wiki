@@ -16,7 +16,7 @@ On ticks where a new path is discovered, you can now see where your creep is hea
 
 ![fatigue](http://i.imgur.com/xcLjXI9.gif)
 
-If you creep can't move due to fatigue, it will now be surrounded by a blue halo. Think of this as a puddle of creep sweat.
+If you creep can't move due to fatigue, it will now be surrounded by a blue halo. Think of this as a puddle of creep persperation.
 
 ### Stuck
 
