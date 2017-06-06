@@ -10,4 +10,4 @@ After [this discussion](https://www.reddit.com/r/screeps/comments/6evtfq/seriali
 
 ## Hostile room avoidance
 
-One thing traveler tries to do is avoid pathing into rooms owned by other players. The original traveler did this by
+One thing traveler tries to do is avoid pathing into rooms owned by other players. The original traveler did this by having each creep check whether the room it was in was owned by another player. To reduce overhead and allow for better customization, I've moved
