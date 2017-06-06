@@ -7,5 +7,5 @@ I've split this article up into a few different sections.
 * [Features](https://github.com/bonzaiferroni/Traveler/wiki/Improving-Traveler:-Features)
     * [Visuals](https://github.com/bonzaiferroni/Traveler/wiki/Improving-Traveler:-Features#visuals)
     * [New options](https://github.com/bonzaiferroni/Traveler/wiki/Improving-Traveler:-Features#new-options)
-* [Important changes]()
+* [Important changes](https://github.com/bonzaiferroni/Traveler/wiki/Improving-Traveler:-Important-Changes)
 * [Performance](https://github.com/bonzaiferroni/Traveler/wiki/Improving-Traveler:-Performance)
