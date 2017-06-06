@@ -1,5 +1,3 @@
-It has been about 6 months since I released my first version of Traveler, and in the meantime I have been looking for ways to improve it. It has been promoted from a lowly gist [to its very own repository](https://github.com/bonzaiferroni/Traveler/)!
-
 ### Contents
 
 * [Features]()
