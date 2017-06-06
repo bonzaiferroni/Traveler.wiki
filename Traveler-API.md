@@ -1,5 +1,3 @@
-# API
-
 ## `travelTo(creep, goal, options?)`
 
 Move creep to `goal`.
