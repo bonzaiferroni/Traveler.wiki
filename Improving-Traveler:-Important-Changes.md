@@ -35,6 +35,10 @@ Some feedback that I got from more than a few people was that it was awkward to 
 
 Similarly, `findTravelPath` will now accept either object as origin and destination.
 
+## `options.ignoreStuck` is now `options.stuckValue`.
+
+More info [here](https://github.com/bonzaiferroni/Traveler/wiki/Improving-Traveler:-Features#optionsstuckvalue-and-smarter-unstuck-behavior).
+
 ## Bugfix: creeps getting out of sync with path due to exits.
 
 There was a bug where a creep might not move off the exit as it was expecting to and get thrown back into the previous room. However, from its perspective it would think that it had moved and so consume the next position in the path. This might make it stay on the exit or when it gets off, be out of sync with its path. 
