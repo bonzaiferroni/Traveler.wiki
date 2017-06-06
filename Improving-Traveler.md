@@ -3,6 +3,8 @@ It has been about 6 months since I released my first version of Traveler, and in
 ### Contents
 
 * [Features]()
+*  Feature 1
+*  Feature 2
 * [Important changes]()
 * [Performance]()
 
