@@ -10,4 +10,22 @@ After [this discussion](https://www.reddit.com/r/screeps/comments/6evtfq/seriali
 
 ## Hostile room avoidance
 
-One thing traveler tries to do is avoid pathing into rooms owned by other players. The original traveler did this by having each creep check whether the room it was in was owned by another player. To reduce overhead and allow for better customization, I've moved
+One thing traveler tries to do is avoid pathing into rooms owned by other players. The original traveler did this by having each creep check whether the room it was in was owned by another player. However, maybe some players want to allow certain rooms that are owned by allies or conquered foes or avoid certain rooms that aren't necessarily owned. 
+
+To make this easier and more consistent with the standard Memory object in screeps, you now work with the object that is supplied by the API when you access `Memory.rooms[roomName]`. To add avoidance, use a statement like this: 
+
+    Memory.rooms[roomName].avoid = 1;
+
+To remove avoidance:
+
+    delete Memory.rooms[roomName].avoid;
+
+If you liked the way creeps will register avoidance rooms automatically when they path into them, that's still in there! You just need to uncomment this line which you will find in `Traveler.travelTo()`
+
+    // uncomment if you would like to register hostile rooms entered
+    // this.updateRoomStatus(creep.room);
+
+You can also access the function outside of the travelTo method:
+
+    Traveler.updateRoomStatus(room);
+
