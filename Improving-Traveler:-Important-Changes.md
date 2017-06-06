@@ -33,7 +33,7 @@ You can also access the function outside of the travelTo method:
 
 Finally, you may want to continue using the avoidance data that your creeps gathered. I've included a function `Traveler.patchMemory(cleanup?: boolean)` which only needs to be called once. This will look at the object that was created at `Memory.empire.hostileRooms` and patch the objects in `Memory.rooms` appropriately. Here is what it does:
 
-    public static patchMemory(cleanup = true) {
+    public static patchMemory(cleanup = false) {
         if (!Memory.empire) { return; }
         if (!Memory.empire.hostileRooms) { return; }
         let count = 0;
@@ -50,6 +50,7 @@ Finally, you may want to continue using the avoidance data that your creeps gath
         if (cleanup) {
             delete Memory.empire.hostileRooms;
         }
+        console.log(`TRAVELER: room avoidance data patched for ${count} rooms`);
     }
 
 ## Destination as `RoomPosition` or `{pos: RoomPosition}`
