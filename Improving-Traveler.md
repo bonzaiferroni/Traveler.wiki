@@ -8,4 +8,4 @@ I've split this article up into a few different sections.
     * [Visuals](https://github.com/bonzaiferroni/Traveler/wiki/Improving-Traveler:-Features#visuals)
     * [New options]()
 * [Important changes]()
-* [Performance]()
+* [Performance](https://github.com/bonzaiferroni/Traveler/wiki/Improving-Traveler:-Performance)
