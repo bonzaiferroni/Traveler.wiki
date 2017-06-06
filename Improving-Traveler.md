@@ -9,16 +9,19 @@ I've added a few visuals to make traveler more interesting and useful. These vis
 ### Show your path
 
 ![show your path](http://i.imgur.com/q24Lb7x.gif)
+
 On ticks where a new path is discovered, you can now see where your creep is headed. If the path was complete it will show up as orange, if incomplete it will show up as red.
 
 ### Fatigue
 
 ![fatigue](http://i.imgur.com/xcLjXI9.gif)
+
 If you creep can't move due to fatigue, it will now be surrounded by a blue halo. Think of this as a puddle of creep sweat.
 
 ### Stuck
 
 ![stuck](http://i.imgur.com/CY7mpsJ.gif)
+
 If your creep discovered it didn't move last tick, it will start showing a purple halo of confusion and doubt. This gets brighter as your stuck value increases until the creep finally decides to repath.
 
 
