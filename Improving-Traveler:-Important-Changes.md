@@ -8,6 +8,8 @@ After [this discussion](https://www.reddit.com/r/screeps/comments/6evtfq/seriali
         return Traveler.travelTo(this, destination, options);
     };
 
+The above prototype addition is already included in Traveler.ts/Traveler.js.
+
 ## Hostile room avoidance
 
 One thing traveler tries to do is avoid pathing into rooms owned by other players. The original traveler did this by having each creep check whether the room it was in was owned by another player. However, maybe some players want to allow certain rooms that are owned by allies or conquered foes or avoid certain rooms that aren't necessarily owned. 
@@ -28,6 +30,27 @@ If you liked the way creeps will register avoidance rooms automatically when the
 You can also access the function outside of the travelTo method:
 
     Traveler.updateRoomStatus(room);
+
+Finally, you may want to continue using the avoidance data that your creeps gathered. I've included a function `Traveler.patchMemory(cleanup?: boolean)` which only needs to be called once. This will look at the object that was created at `Memory.empire.hostileRooms` and patch the objects in `Memory.rooms` appropriately. Here is what it does:
+
+    public static patchMemory(cleanup = true) {
+        if (!Memory.empire) { return; }
+        if (!Memory.empire.hostileRooms) { return; }
+        let count = 0;
+        for (let roomName in Memory.empire.hostileRooms) {
+            if (Memory.empire.hostileRooms[roomName]) {
+                if (!Memory.rooms[roomName]) { Memory.rooms[roomName] = {} as any; }
+                Memory.rooms[roomName].avoid = 1;
+                count++;
+            }
+            if (cleanup) {
+                delete Memory.empire.hostileRooms[roomName];
+            }
+        }
+        if (cleanup) {
+            delete Memory.empire.hostileRooms;
+        }
+    }
 
 ## Destination as `RoomPosition` or `{pos: RoomPosition}`
 
