@@ -47,7 +47,22 @@ This replaces `options.ignoreStuck` and represents the `stuckCount` at which you
 This lets you set a probability that your creeps will repath even with the same destination. It can be helpful in situations where your creeps need to reevaluate their path more often (perhaps a raiding situation where the costmatrix is changing). Setting it to 1 will make them repath every tick, .5 will give them a 50% chance of repathing, and .1 a 10% chance.
 
 ### `options.travelData`
-If you supply traveler with an empty object, it will return all sorts of useful information. 
+If you supply traveler with an empty object, it will return all sorts of useful information. Here is the interface that shows the data that is returned:
+
+    interface TravelToReturnData {
+        nextPos?: RoomPosition;
+        pathfinderReturn?: PathfinderReturn;
+        state?: TravelState;
+        path?: string;
+    }
+
+Here is an example of how you might use it:
+
+    let data = {} as TravelToReturnData;
+    creep.travelTo(destination, {returnData: data});
+    if (data.path) { creep.say(`${data.path.length} more!`); }
+
+![return data example](http://i.imgur.com/V1vUukz.gif)
 
 # Performance
 
