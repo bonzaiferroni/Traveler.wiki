@@ -33,7 +33,7 @@ In this mode, swamps are given a cost of 1. So all passable tiles will have a co
 ### `options.stuckValue` and smarter unstuck-behavior
 This replaces `options.ignoreStuck` and represents the `stuckCount` at which your creep considers itself stuck. As before, `stuckCount` is incremented on ticks where your creep is trying to move but isn't going anywhere (and reset to 0 on ticks where it has successfully moved along the path). However, creeps don't repath automatically after reaching the `stuckValue`. Rather, there is a 50% chance they will repath after this happens. In my experience this results in better unstuck-behavior. There is a chance one creep will move first and that breaks up the congestion, and also stops them from all trying to move along the same detour at once. The default value is `2`.
 
-If you want to complete ignore stuck repathing (like ignoreStuck did) just pass in `Number.MAX_VALUE`.
+If you want to completely ignore stuck repathing (like ignoreStuck did) just pass in `Number.MAX_VALUE`.
 
 ### `options.repath`
 This lets you set a probability that your creeps will repath even with the same destination. It can be helpful in situations where your creeps need to reevaluate their path more often (perhaps a raiding situation where the costmatrix is changing). Setting it to 1 will make them repath every tick, .5 will give them a 50% chance of repathing, and .1 a 10% chance.
