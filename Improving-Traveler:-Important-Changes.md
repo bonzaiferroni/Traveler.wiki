@@ -29,3 +29,17 @@ You can also access the function outside of the travelTo method:
 
     Traveler.updateRoomStatus(room);
 
+## Destination as `RoomPosition` or `{pos: RoomPosition}`
+
+Some feedback that I got from more than a few people was that it was awkward to use Traveler when your destination was just a RoomPosition. `travelTo` will now accept either an object with the property `{pos: RoomPosition}` or just a `RoomPosition`.
+
+Similarly, `findTravelPath` will now accept either object as origin and destination.
+
+## Bugfix: creeps getting out of sync with path due to exits.
+
+There was a bug where a creep might not move off the exit as it was expecting to and get thrown back into the previous room. However, from its perspective it would think that it had moved and so consume the next position in the path. This might make it stay on the exit or when it gets off, be out of sync with its path. 
+
+Stuck detection has improved and now looks for a situation like this. Please let me know if any bugs like this persist.
+
+There were many more fixes since the first version was released. You can check out the Changelog in git [README.md](https://github.com/bonzaiferroni/Traveler/blob/master/README.md).
+
