@@ -35,6 +35,8 @@ This replaces `options.ignoreStuck` and represents the `stuckCount` at which you
 
 If you want to completely ignore stuck repathing (like ignoreStuck did) just pass in `Number.MAX_VALUE`.
 
+Giving a creep a higher-than-default stuck value essentially gives it the "right of way", other creeps will repath before it does most of the time.
+
 ### `options.repath`
 This lets you set a probability that your creeps will repath even with the same destination. It can be helpful in situations where your creeps need to reevaluate their path more often (perhaps a raiding situation where the costmatrix is changing). Setting it to 1 will make them repath every tick, .5 will give them a 50% chance of repathing, and .1 a 10% chance.
 
