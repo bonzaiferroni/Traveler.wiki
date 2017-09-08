@@ -15,7 +15,7 @@ property | type | description
 --- | --- | ---
 `ignoreRoads` | boolean | Creeps won't prefer roads above plains (will still prefer them to swamps). Default is `false`.
 `ignoreCreeps` | boolean | Will not path around other creeps. Default is `true`.
-`offroad` | boolean | Creeps won't plains or roads over swamps, all costs will be 1. Default is `false`.
+`offRoad` | boolean | Creeps won't prefer plains or roads over swamps, all costs will be 1. Default is `false`.
 `stuckValue` | boolean | Number of ticks of non-movement before a creep considers itself stuck. Default is 2.
 `ignoreStructures` | boolean | Will not path around structures. Default is `false`.
 `preferHighway` | boolean | Creep prefer to travel along highway (empty rooms in between sectors). Default is `false`
