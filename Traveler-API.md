@@ -9,7 +9,7 @@ argument | type | description
 `options` | Object | Optional object with one or more of properties described below
 
 ## creep.MoveOffRoad(target, dist)
-# Moves a creep to an off road location near the target
+### Moves a creep to an off road location near the target
 argument | type | description
 --- | --- | ---
 `target` | Object | Your target.
@@ -17,19 +17,19 @@ argument | type | description
 *Warning: This is a beta function and is CPU intensive.
 
 ## Room.GetDistanceToRoom(destination)
-# Gets walking (not linear) distance to a room
+### Gets walking (not linear) distance to a room
 argument | type | description
 --- | --- | ---
 `destination` | room name | Destination room.
 
 ## RoomPosition.FindPathTo(destination, options)
-# Gets pathway from one object to another.
+### Gets pathway from one object to another.
 argument | type | description
 --- | --- | ---
 `destination` | Object | Destination object
 `options` | Object | Optional object with one or more of properties described below
 
-### Options
+## Options
 
 property | type | description
 --- | --- | ---
