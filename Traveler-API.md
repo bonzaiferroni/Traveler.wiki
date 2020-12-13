@@ -1,7 +1,7 @@
 
-### Arguments
+# Arguments
 ## creep.travelTo(creep, goal, options)
-#Move creep to `goal`.
+### Move creep to `goal`.
 argument | type | description
 --- | --- | ---
 `creep` | Creep | The creep you want to move.
